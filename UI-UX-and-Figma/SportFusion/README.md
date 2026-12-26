@@ -10,10 +10,6 @@ https://stable-tomato-61409658.figma.site
 
 https://github.com/nakathmohammed/SportFusionE-commerceWebsite
 
-## Figma Prototype
-
-https://www.figma.com/make/uA157tLuohYjYmD1Cct34o/SportFusion-E-commerce-Website
-
 ## Project Type
 
 Multimedia Top-up Academic Project
