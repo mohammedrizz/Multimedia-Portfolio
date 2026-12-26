@@ -2,7 +2,7 @@
 
 A centralised sportswear e-commerce website.
 
-## Live Website
+## Figma Prototype Live Website
 
 https://stable-tomato-61409658.figma.site
 
