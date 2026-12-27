@@ -32,7 +32,7 @@ https://github.com/nakathmohammed/SportFusionE-commerceWebsite
 ## Project Screenshots
 
 ### Homepage
-![SportFusion Homepage](./screenshots/01-homepage.png)
+![SportFusion Homepage](01-homepage.png)
 
 ### Product Listing
 ![SportFusion Product Listing](./screenshots/02-product-listing.png)
