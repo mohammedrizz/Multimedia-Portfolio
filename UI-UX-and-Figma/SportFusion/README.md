@@ -31,23 +31,12 @@ https://github.com/nakathmohammed/SportFusionE-commerceWebsite
 
 ## Project Screenshots
 
-### Homepage
-![SportFusion Homepage](./screenshots/01-homepage.png.png)
+Explore the SportFusion website design screenshots:
 
-### Product Listing
-![SportFusion Product Listing](./screenshots/02-product-listing.png.png)
-
-### Product Details
-![SportFusion Product Details](./screenshots/03-product-details.png.png)
-
-### Shopping Cart
-![SportFusion Shopping Cart](./screenshots/04-shopping-cart.png.png)
-
-### Wishlist
-![SportFusion Wishlist](./screenshots/05-wishlist.png.png)
-
-### FAQ
-![SportFusion Wishlist](./screenshots/06-FAQ.png.png)
-
-### About Us
-![SportFusion Wishlist](./screenshots/07-about-us.png.png)
+- [01 - Homepage](./screenshots/01-homepage.png.png)
+- [02 - Product Listing](./screenshots/02-product-listing.png.png)
+- [03 - Product Details](./screenshots/03-product-details.png.png)
+- [04 - Shopping Cart](./screenshots/04-shopping-cart.png.png)
+- [05 - Wishlist](./screenshots/05-wishlist.png.png)
+- [06 - FAQ](./screenshots/06-FAQ.png.png)
+- [07 - About Us](./screenshots/07-about-us.png.png)
