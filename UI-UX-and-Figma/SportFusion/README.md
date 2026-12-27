@@ -35,19 +35,19 @@ https://github.com/nakathmohammed/SportFusionE-commerceWebsite
 ![SportFusion Homepage](./screenshots/01-homepage.png.png)
 
 ### Product Listing
-![SportFusion Product Listing](./screenshots/02-product-listing.png)
+![SportFusion Product Listing](./screenshots/02-product-listing.png.png)
 
 ### Product Details
-![SportFusion Product Details](./screenshots/03-product-details.png)
+![SportFusion Product Details](./screenshots/03-product-details.png.png)
 
 ### Shopping Cart
-![SportFusion Shopping Cart](./screenshots/04-shopping-cart.png)
+![SportFusion Shopping Cart](./screenshots/04-shopping-cart.png.png)
 
 ### Wishlist
-![SportFusion Wishlist](./screenshots/05-wishlist.png)
+![SportFusion Wishlist](./screenshots/05-wishlist.png.png)
 
 ### FAQ
-![SportFusion Wishlist](./screenshots/06-FAQ.png)
+![SportFusion Wishlist](./screenshots/06-FAQ.png.png)
 
 ### About Us
-![SportFusion Wishlist](./screenshots/07-about-us.png)
+![SportFusion Wishlist](./screenshots/07-about-us.png.png)
