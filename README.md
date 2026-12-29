@@ -59,4 +59,4 @@ A centralised sportswear e-commerce website bringing multiple sportswear brands 
 
 GitHub: (https://github.com/mohammedrizz)
 
-LinkedIn: (www.linkedin.com/in/nakath-mohamed)
+LinkedIn: (www.linkedin.com/in/mohammedrizz)
