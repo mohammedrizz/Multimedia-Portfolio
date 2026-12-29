@@ -27,7 +27,7 @@ https://stable-tomato-61409658.figma.site
 ### Source Code
 View the project source code on GitHub.
 
-https://github.com/nakathmohammed/SportFusionE-commerceWebsite
+https://github.com/mohammedrizz/SportFusionE-commerceWebsite
 
 ## Project Screenshots
 
